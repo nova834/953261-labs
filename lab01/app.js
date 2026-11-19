@@ -22,7 +22,16 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  // TODO: add GET /api/me here
+  if (req.method === "GET" && req.url === "/api/me") {
+    const me = {
+      name: "Thunpisit Jantarasiri",
+      studentId: "692115020",
+      favouriteLanguage: "JavaScript",
+    };
+    res.writeHead(200, { "Content-Type": "application/json" });
+    res.end(JSON.stringify(me));
+    return;
+  }
 
   // TODO: replace this with a proper 404 response
   res.writeHead(200, { "Content-Type": "text/plain" });
