@@ -2,15 +2,35 @@
 // Run:  npm start
 import { menu } from "./data/menu.js";
 import { orders } from "./data/orders.js";
-import { menuLine, orderTotal, averageOrder } from "./src/cafe.js";
+import { menuLine, orderTotal, averageOrder, itemsWithTag } from "./src/cafe.js";
 
 console.log("=== Kad Café menu ===");
 menu.forEach((item) => console.log(menuLine(item)));
 
 console.log("\n=== Today's orders ===");
-// TODO (Part D): print one line per order, e.g.  "A001 Mint — 160 THB"
+// Part D: one line per order
+orders.forEach(function (order) {
+  const total = orderTotal(order, menu);
+  console.log(order.id + " " + order.customer + " — " + total + " THB");
+});
 
 console.log("\n=== Summary ===");
-// TODO (Part D): print the number of orders, the total sales and the average order.
+// Part D: number of orders, total sales, average order
+const numberOfOrders = orders.length;
 
-// TODO (Part D): print the result of your own function (see the lab sheet).
+const totalSales = orders.reduce(function (sum, order) {
+  const total = orderTotal(order, menu);
+  return sum + total;
+}, 0);
+
+const average = averageOrder(orders, menu);
+
+console.log("Orders: " + numberOfOrders);
+console.log("Total sales: " + totalSales + " THB");
+console.log("Average order: " + average + " THB");
+
+// Part D: result of my own function
+console.log("\n=== Items tagged 'cold' ===");
+const coldItems = itemsWithTag(menu, "cold");
+const coldText = coldItems.join(", ");
+console.log(coldText);

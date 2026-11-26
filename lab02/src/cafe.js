@@ -101,7 +101,4 @@ export function namesByCategory(menu) {
 }
 
 
-export function itemWithTag(menu, tag) {
-  return menu
-  
-}
+
