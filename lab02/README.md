@@ -16,14 +16,14 @@ npm test         # Part C
 npm start        # Part D — the daily report
 ```
 
-## My own function (Part D)
+### My own function (Part D)
 
-_Name of your function, what it returns, and which array methods it uses._
+`itemsWithTag(menu, tag)` returns the names of items with a given tag. It uses `filter` and `map`.
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: when would you use map, filter, find and reduce?_
+`map` changes every item, `filter` keeps some items, `find` gets one item, and `reduce` adds everything into one value.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used Claude to explain errors and give example code. I typed and tested the code myself.
