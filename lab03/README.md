@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Thunpisit Jantarasiri |
+| **Nickname** | Petch |
+| **Student ID** | 692115020 |
 | **Section** | 701 |
 
 ## How to run
@@ -26,8 +26,9 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
+fetch needs two awaits because the first one gets the response and the second one (res.json()) reads the data. While loading, my page shows "Loading menu…" and if it fails it shows a red error message.
+
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used Claude to help me write and understand the code, and to fix my VS Code and git problems.
